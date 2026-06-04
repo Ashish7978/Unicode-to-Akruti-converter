@@ -48,6 +48,35 @@ export const unicodeToAkrutiCharMap = [
     "ଌ" , "&" ,// lu
     "୍ରୁ" , "î" ,// halanta-r-u
     "୍ରୂ" , "ï" ,// halanta-r-dirgha u
+    // ── Full conjunct Unicode sequences (MUST be before halanta+single-char entries) ──
+    "ତ୍ତ" , "©" ,// tta   ← prevents ତ୍ being consumed before ତ୍ତ matches
+    "ଣ୍ଟ" , "<" ,// NTa   ← prevents ଣ୍ being consumed before ଣ୍ଟ matches
+    "ନ୍ତ" , "«" ,// nta
+    "ଟ୍ଟ" , "…" ,// TT
+    "ଣ୍ଣ" , "‰" ,// NN
+    "ଣ୍ଡ" , "Š" ,// ND
+    "ଣ୍ଠ" , "Œ" ,// NTh
+    "ଣ୍ଢ" , "‹" ,// NDh
+    "ଜ୍ଜ" , "{" ,// jja
+    "ଦ୍ଦ" , "Ÿ" ,// dda
+    "ଦ୍ଧ" , "¡" ,// ddha
+    "ପ୍ପ" , "®" ,// ppa
+    "ବ୍ବ" , "±" ,// bba
+    "ଚ୍ଚ" , "y" ,// cca
+    "ଚ୍ଛ" , "z" ,// ccha
+    "ଷ୍ଟ" , "Á" ,// ShTa
+    "ଷ୍ଠ" , "Â" ,// ShTha
+    "କ୍ଷ" , "l" ,// ksha
+    "ଙ୍କ" , "u" ,// nka
+    "ଙ୍ଖ" , "v" ,// nkha
+    "ଙ୍ଗ" , "w" ,// nga
+    "ଙ୍ଘ" , "x" ,// ngha
+    "ଞ୍ଚ" , "*" ,// ncha
+    "ଞ୍ଛ" , "‚" ,// nchha
+    "ଞ୍ଜ" , "¬" ,// nja
+    "ସ୍ତ" , "É" ,// sta
+    "ସ୍ଥ" , "iÚ",// stha
+    // ── Halanta + single consonant (fallback stacked forms) ──
     "୍କ" , "Ñ" ,// halanta-k
     "୍ଖ" , "Ò" ,// halanta-kh
     "୍ଗ" , "Ó" ,// halanta-g
